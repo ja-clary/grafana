@@ -37,6 +37,10 @@ const (
 	WeightHelp
 )
 
+// WeightLabs places Labs between the app/plugin sections and Administration
+// without shifting the weights above.
+const WeightLabs = WeightConfig - 50
+
 const (
 	NavIDRoot                 = "root"
 	NavIDDashboards           = "dashboards/browse"
@@ -55,6 +59,7 @@ const (
 	NavIDCfgPlugins           = "cfg/plugins"
 	NavIDCfgAccess            = "cfg/access"
 	NavIDBookmarks            = "bookmarks"
+	NavIDLabs                 = "labs"
 )
 
 type NavLink struct {

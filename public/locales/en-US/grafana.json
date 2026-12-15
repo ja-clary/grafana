@@ -9666,6 +9666,57 @@
     }
   },
   "label-dropdown-info": "Can't find your label? Enter it manually",
+  "labs": {
+    "empty": "No feature toggles match your filters",
+    "error": {
+      "title": "Failed to load feature toggles"
+    },
+    "filter": {
+      "all": "All",
+      "disabled": "Disabled",
+      "enabled": "Enabled",
+      "overridden": "Overridden",
+      "placeholder": "Search by name or description"
+    },
+    "info": {
+      "browser": "Use the switches to override a toggle for the Grafana frontend in this browser only. Overrides apply after a page reload and don't change server-side behavior or affect other users.",
+      "server": "The Server column shows toggles set in the <1>[feature_toggles]</1> configuration section. Changing them requires editing the configuration and restarting Grafana.",
+      "title": "How Labs works"
+    },
+    "loading": "Loading feature toggles...",
+    "reload": {
+      "body": "Grafana reads feature toggle overrides when the page loads.",
+      "button": "Reload now",
+      "title": "Reload to apply your changes"
+    },
+    "reset-all": "Reset all overrides",
+    "stage": {
+      "deprecated": "Deprecated",
+      "experimental": "Experimental",
+      "ga": "GA",
+      "private-preview": "Private preview",
+      "public-preview": "Public preview"
+    },
+    "summary": "{{enabled}} of {{total}} enabled",
+    "table": {
+      "aria-label-toggle": "Toggle {{name}}",
+      "badge-dev-mode": "Dev mode only",
+      "badge-frontend": "Frontend",
+      "badge-overridden": "Overridden",
+      "badge-restart": "Restart required",
+      "badge-unknown": "Unknown",
+      "header-browser": "In this browser",
+      "header-name": "Feature toggle",
+      "header-server": "Server",
+      "header-stage": "Stage",
+      "server-disabled": "Disabled",
+      "server-enabled": "Enabled",
+      "tooltip-frontend": "Fully applied by a browser override",
+      "tooltip-reset": "Reset to server value",
+      "tooltip-restart": "The server reads this toggle at startup only",
+      "tooltip-unknown": "Enabled in the server configuration but not defined by this version of Grafana"
+    }
+  },
   "layers": {
     "layer-drag-drop-list": {
       "draggable-aria-label": "Drag and drop to reorder",
@@ -10821,6 +10872,10 @@
     },
     "kubernetes": {
       "title": "Kubernetes"
+    },
+    "labs": {
+      "subtitle": "Browse feature toggles and try them out in your browser",
+      "title": "Labs"
     },
     "library-panels": {
       "subtitle": "Reusable panels that can be added to multiple dashboards",
