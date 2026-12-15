@@ -87,6 +87,8 @@ export function getNavTitle(navId: string | undefined) {
       return t('nav.alerting-admin.title', 'Settings');
     case 'alerts/recently-deleted':
       return t('nav.alerts-recently-deleted.title', 'Recently deleted');
+    case 'labs':
+      return t('nav.labs.title', 'Labs');
     case 'cfg':
       return t('nav.config.title', 'Administration');
     case 'cfg/general':
@@ -200,6 +202,8 @@ export function getNavTitle(navId: string | undefined) {
 
 export function getNavSubTitle(navId: string | undefined) {
   switch (navId) {
+    case 'labs':
+      return t('nav.labs.subtitle', 'Browse feature toggles and try them out in your browser');
     case 'dashboards':
       return t('nav.dashboards.subtitle', 'Create and manage dashboards to visualize your data');
     case 'dashboards/browse':
