@@ -601,7 +601,7 @@ useMTPlugins,2025-12-05T07:09:41Z,,b3648f0823a04a706c7bff3383ef8db4eef7c938,Hugo
 perPanelFiltering,2025-12-08T16:18:04Z,,7ea009c7f8c42c1f2f43b8e8ba99dfe14cebecf2,Victor Marin
 kubernetesUnifiedStorageQuotas,2025-12-09T15:40:34Z,,a3daf0e39dab576ae860badffe4e10fcdb023f87,owensmallwood
 multiPropsVariables,2025-12-09T17:11:49Z,,4b999cd9438809972a1daa2e1c9cdb79d2c00e70,Marc M.
-recentlyViewedDashboards,2025-12-10T16:28:19Z,,094b6a36dc702aabef881284b6dea01a327da216,Yunwen Zheng
+recentlyViewedDashboards,2025-12-10T16:28:19Z,2026-12-21T09:06:41Z,094b6a36dc702aabef881284b6dea01a327da216,Yunwen Zheng
 elasticsearchRawDSLQuery,2025-12-15T19:11:05Z,,956ab0514812531b3623053bbe92539988069bb1,Andrew Hackmann
 pluginInsights,2025-12-16T10:20:18Z,2025-12-18T17:11:33Z,1f4f2b4d7c6af8fb32fbba448a95d85e8886d632,Yulia Shanyrova
 drilldownRecommendations,2025-12-17T12:52:59Z,,a1a665e26b8200021bdfd12bd1917439cb5456bd,Victor Marin
@@ -617,7 +617,7 @@ reportingCsvEncodingOptions,2026-01-08T12:56:54Z,,dff9bea3e8e310fb3ac82f6d2d686c
 kubernetesAuthzCoreRolesApi,2026-01-12T08:00:51Z,,81b868ae9121796300aff91ed35a30d3139f1be8,Gabriel MABILLE
 kubernetesAuthzRoleBindingsApi,2026-01-12T08:00:51Z,,81b868ae9121796300aff91ed35a30d3139f1be8,Gabriel MABILLE
 kubernetesAuthzRolesApi,2026-01-12T08:00:51Z,,81b868ae9121796300aff91ed35a30d3139f1be8,Gabriel MABILLE
-experimentRecentlyViewedDashboards,2026-01-13T15:22:20Z,,ec1ace398e1ed3ae35a358e9dbbe7e6f50f67375,Alex Khomenko
+experimentRecentlyViewedDashboards,2026-01-13T15:22:20Z,2026-12-21T09:06:41Z,ec1ace398e1ed3ae35a358e9dbbe7e6f50f67375,Alex Khomenko
 alertingSyncDispatchTimer,2026-01-14T09:04:29Z,,9d1d0e72c2a40f5b8836898141370c38b1735acd,Tito Lins
 alertingNavigationV2,2026-01-14T10:58:11Z,,170ac31c5ad5527c17e838949ce68dc5c5752c34,Alejandro Fraenkel
 kubernetesAuthzGlobalRolesApi,2026-01-15T08:13:46Z,,47fcc1d7e543e3cecfec6c02229bfeff0e0d1877,Gabriel MABILLE
