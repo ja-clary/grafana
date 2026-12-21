@@ -11,8 +11,8 @@ import { getFolderFixtures } from '@grafana/test-utils/unstable';
 import { backendSrv } from 'app/core/services/backend_srv';
 import { contextSrv } from 'app/core/services/context_srv';
 
-import { getRecentlyViewedDashboards } from './api/recentlyViewed';
 import BrowseDashboardsPage from './BrowseDashboardsPage';
+import { getRecentlyViewedDashboards } from './api/recentlyViewed';
 import * as permissions from './permissions';
 
 setBackendSrv(backendSrv);
